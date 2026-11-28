@@ -5,6 +5,9 @@
   "description": "One tracked object or debris population entry for the Phase 1 knowledge-consolidation registry (see docs/research/). objectType intentionally matches the taxonomy used by telemetry-protocol's OTF-1 'target' field, so an entry logged here and an OTF-1 capture event for the same object stay consistent.",
   "type": "object",
   "required": ["objectType", "source"],
+  "dependentRequired": {
+    "apogeeAltitude_km": ["perigeeAltitude_km"]
+  },
   "additionalProperties": false,
   "properties": {
     "catalogId": {
@@ -28,6 +31,31 @@
     "estimatedMass_kg": {
       "type": "number",
       "minimum": 0
+    },
+    "perigeeAltitude_km": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Altitude of the orbit's lowest point above the Earth's equatorial radius (6378.137 km), km. Used by tools/lifetime.py."
+    },
+    "apogeeAltitude_km": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Altitude of the highest point above the equatorial radius, km. Leave out for a circular orbit. It cannot be below the perigee, which tools/lifetime.py checks (a JSON Schema cannot compare the two)."
+    },
+    "inclination_deg": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 180
+    },
+    "crossSection_m2": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Mean cross-section facing the air, m^2, as drag sees it. For a tumbling convex body, a quarter of its surface area (Cauchy); a fragment is not convex, so for one this is a guess."
+    },
+    "dragCoefficient": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Drag coefficient. About 2.2 is usual where nothing better is known."
     },
     "captureApproach": {
       "type": "string",

@@ -57,6 +57,13 @@ The Phase 1 knowledge-consolidation work described in the
   taxonomy as [`telemetry-protocol`](https://github.com/Overby-Industries/telemetry-protocol)'s
   OTF-1 format so an object logged here and a capture event for it stay
   consistent. Validate entries with `python tools/validate.py`.
+- [`tools/lifetime.py`](tools/lifetime.py) — how long each entry with an
+  orbit would stay up with nothing done to it, in three solar-activity
+  atmospheres, and whether that is within 5 and within 25 years. It runs the
+  [ion-propulsion-simulator](https://github.com/Overby-Industries/ion-propulsion-simulator)'s
+  `abep_sweep`; see
+  [`docs/research/orbital-lifetime.md`](docs/research/orbital-lifetime.md)
+  for what the answers mean.
 
 ## Getting our Tech & Capabilities Started
 Our debris cleanup service stands on Overby’s **zero-waste engineering mandate**:

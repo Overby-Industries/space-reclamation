@@ -18,6 +18,10 @@ before any hardware gets designed. This directory is that registry.
   outline for the Phase 1 deliverable report. It's an outline, not a
   finished report: the actual data-gathering is the Phase 1 work itself,
   not something to fabricate ahead of it.
+- [`orbital-lifetime.md`](orbital-lifetime.md) — how long the registry's
+  objects would stay in orbit with nothing done to them
+  ([`../../tools/lifetime.py`](../../tools/lifetime.py)), what the answers
+  mean and how far to trust them.
 - [`../../data/`](../../data/) — the structured (JSON) side of the
   registry: a schema for logging tracked objects/mitigation-approach
   metadata, separate from the narrative research above.

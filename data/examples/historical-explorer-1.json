@@ -1,0 +1,12 @@
+{
+  "objectType": "derelict-satellite",
+  "sizeClass_cm": ">100",
+  "estimatedMass_kg": 13.97,
+  "perigeeAltitude_km": 358,
+  "apogeeAltitude_km": 2550,
+  "inclination_deg": 33.24,
+  "crossSection_m2": 0.251,
+  "dragCoefficient": 2.2,
+  "source": "docs/research/sources.md#orbital-lifetime",
+  "notes": "Historical example for tools/lifetime.py, not debris in orbit today: Explorer 1, which re-entered on 31 March 1970 after 12.2 years. Mass, size and orbit as in the ion-propulsion-simulator's validation case 42 (Wikipedia and its mirrors); NASA's fast facts give 14 kg, 203 x 15.9 cm and 354 x 2515 km. It tumbled, so the cross-section is a quarter of the cylinder's surface (Cauchy); the drag coefficient is an assumption."
+}
