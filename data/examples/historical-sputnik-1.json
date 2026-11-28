@@ -1,0 +1,13 @@
+{
+  "objectType": "derelict-satellite",
+  "sizeClass_cm": "10-100",
+  "orbitalRegime": "LEO",
+  "estimatedMass_kg": 83.6,
+  "perigeeAltitude_km": 215,
+  "apogeeAltitude_km": 939,
+  "inclination_deg": 65.1,
+  "crossSection_m2": 0.264208,
+  "dragCoefficient": 2.2,
+  "source": "docs/research/sources.md#orbital-lifetime",
+  "notes": "Historical example for tools/lifetime.py, not debris in orbit today: Sputnik 1, which came down on 4 January 1958 after 92 days. Mass, size and orbit as in Wikipedia's article (read 28 November 2026); the cross-section is that of the 58 cm sphere, its antennas left out, and the drag coefficient is an assumption. The lifetime model keeps it up longer than it stayed (ion-propulsion-simulator, VALIDATION finding 32)."
+}
